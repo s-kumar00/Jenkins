@@ -9,6 +9,9 @@ Credits: This approach is mostly based on the [official instructions](https://ww
 ## Step 0
 
 Install Docker locally (probably using Docker Desktop is the easiest approach).
+<div style="width: 100%; height: 50vh; overflow: hidden;">
+  <img style="width: 100%; height: auto;" alt="GIF" src="./Docker.png" />
+</div>
 
 ## Step 1
 
@@ -16,7 +19,7 @@ Clone this repository or download its contents.
 
 ## Step 2
 
-Open a terminal window in the same directory where the `Dockerfile` from this repository is located. Build the Jenkins Docker image:
+Open a terminal window or vscode in the same directory where the `Dockerfile` from this repository is located. Build the Jenkins Docker image:
 
 ```
 docker build -t my-jenkins .
